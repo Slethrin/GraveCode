@@ -13,7 +13,7 @@ public:
         while(!pq.empty()){
             pair<int,int> p =  pq.top();
             pq.pop();
-            if (p.first > dist[p.second]) continue;
+            // if (p.first > dist[p.second]) continue;
             if(m.find(p.second)==m.end()) continue;
             vector<pair<int,int>> temp = m[p.second];
             for(int i =0;i<temp.size();i++){
