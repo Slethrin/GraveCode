@@ -6,8 +6,8 @@ public:
         for(int i =0;i<v.size();i++){
             m[v[i][0]-1].push_back({v[i][1]-1, v[i][2]}); 
         }
-        priority_queue<pair<int,int>, vector<pair<int,int>>, greater<pair<int,int>>> pq;
-       
+        // priority_queue<pair<int,int>, vector<pair<int,int>>, greater<pair<int,int>>> pq;
+       priority_queue<pair<int,int>>pq;
         pq.push({0,k-1});
         dist[k-1]= 0 ;
         while(!pq.empty()){
